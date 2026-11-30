@@ -1,3 +1,9 @@
+<h1 align="center">
+  <img src="icon.svg" width="64" height="64" alt="">
+  <br>
+  dsh-exa-tools
+</h1>
+
 <p align="center">
   <a href="https://www.npmjs.com/package/dsh-exa-tools"><img src="https://img.shields.io/npm/v/dsh-exa-tools?logo=npm" alt="npm version"></a>
   <a href="https://dshfind.com/zh/plugins/Vikrant-Aleph/dsh-exa-tools?ref=badge"><img src="https://dshfind.com/api/badge/Vikrant-Aleph/dsh-exa-tools?lang=zh" alt="dshfind"></a>
@@ -7,12 +13,6 @@
   <a href="https://github.com/Vikrant-Aleph/dsh-exa-tools/blob/main/LICENSE"><img src="https://img.shields.io/github/license/Vikrant-Aleph/dsh-exa-tools" alt="License"></a>
   <a href="https://www.npmjs.com/package/dsh-exa-tools"><img src="https://img.shields.io/node/v/dsh-exa-tools?logo=node.js" alt="Node.js requirement"></a>
 </p>
-
-<h1 align="center">
-  <img src="icon.svg" width="64" height="64" alt="">
-  <br>
-  dsh-exa-tools
-</h1>
 
 给 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)（DSH）接入 Exa 搜索的插件，为 profile 中的每个 agent 增加五个工具：
 
