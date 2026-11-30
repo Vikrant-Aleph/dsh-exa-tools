@@ -23,6 +23,12 @@
 
 [English](README.en-US.md) · [技术文档](docs/TECHNICAL.md) · [Technical documentation](docs/TECHNICAL.en-US.md)
 
+## 界面预览
+
+<img src="https://raw.githubusercontent.com/Vikrant-Aleph/dsh-exa-tools/main/assets/screenshots/preview-settings.png" width="640" height="597" alt="Exa 搜索设置界面预览：API 模式状态行、Key 输入框、回退开关与限额参数">
+
+填好 Key 后设置页的样子：顶部状态行从「免费模式」变成「API 模式」，下面是 Key 输入框、失败回退开关，以及搜索/抓取的限额与超时。
+
 ## 环境要求
 
 - DeepSeek Harness `>=0.1.7-rc.1`（Desktop 或 Web profile）。已对照 0.1.7-rc.1 至 0.2.2-rc.5 各发布线的源码核实所需 API 齐备，并在 0.2.2-rc.5 上完整实测；不设上限。设置页的导航图标需要 `>=0.2.2-rc.1`，更老版本显示默认图标。详见[技术文档的版本兼容一节](docs/TECHNICAL.md#10-版本兼容)。

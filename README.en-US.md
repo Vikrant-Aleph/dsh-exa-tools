@@ -23,6 +23,12 @@ Three more tools are API-only — `exa_answer` (Q&A), `exa_search_advanced` (fil
 
 [中文文档](README.md) · [Technical documentation](docs/TECHNICAL.en-US.md) · [技术文档](docs/TECHNICAL.md)
 
+## Preview
+
+<img src="https://raw.githubusercontent.com/Vikrant-Aleph/dsh-exa-tools/main/assets/screenshots/preview-settings.png" width="640" height="597" alt="Exa tools settings page preview: API mode status, API key field, fallback switch, and limits">
+
+The settings page (Chinese UI) once a key is set: the status line switches from Free mode to API mode, with the key field, the failure-fallback switch, and the limit and timeout values below it.
+
 ## Requirements
 
 - DeepSeek Harness `>=0.1.7-rc.1` (Desktop or Web profile). The required APIs were verified against the published sources of every release line from 0.1.7-rc.1 to 0.2.2-rc.5, and fully exercised on 0.2.2-rc.5; no upper bound. The settings-page navigation icon needs `>=0.2.2-rc.1`; older releases show the default glyph. See [Version compatibility](docs/TECHNICAL.en-US.md#10-version-compatibility).
